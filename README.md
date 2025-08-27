@@ -1,2 +1,2 @@
 # My-Agent
-Try to build an agent with my single celled Brain
+Try to build an agent with my single-cell Brain
